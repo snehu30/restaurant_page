@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Restaurant</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Fresh, tasty food served with love. Dine-in • Takeaway • Delivery" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#"><span>Restaurant</span></a>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="btn btn-sm">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <h1>Good food, good mood.</h1>
+        <div class="hero-actions">
+          <a href="#menu" class="btn">View Menu</a>
+          <a href="#contact" class="btn btn-outline">Book a Table</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="section">
+      <div class="container">
+        <h2 class="section-title">Popular Dishes</h2>
+        <div class="grid">
+          <article class="card">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.jLfi9Oh-nxmjcUFl2MpD4AHaE8?pid=Api&P=0&h=180" alt="Grilled chicken with herbs" />
+            <div class="card-body">
+              <h3>Herb Grilled Chicken</h3>
+              <p>Juicy chicken, garden herbs, lemon butter.</p>
+              <span class="price">₹349</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.67HufXX0DvcQawQzK7VxgQHaH4?pid=Api&P=0&h=180" alt="Classic Margherita pizza" />
+            <div class="card-body">
+              <h3>Margherita Pizza</h3>
+              <p> tomatoes, mozzarella, basil.</p>
+              <span class="price">₹299</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://ranveerbrar.com/wp-content/uploads/2021/02/Manchow-soup_Fotor-scaled.jpg" alt="Manchow soup" />
+            <div class="card-body">
+              <h3>Manchow Soup</h3>
+              <p>Chinese taste</p>
+              <span class="price">₹279</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.qF_LrQHHy4LQ8lP-6-ax4QHaLH?pid=Api&P=0&h=180" alt="Chocolate lava cake dessert" />
+            <div class="card-body">
+              <h3>Chocolate Lava Cake</h3>
+              <p>Warm center, vanilla ice cream.</p>
+              <span class="price">₹199</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section section-alt">
+      <div class="container split">
+        <div>
+          <h2 class="section-title">About Us</h2>
+          <p>
+            Founded in 2012, Spice & Spoon celebrates comfort food with
+            a modern twist. We source fresh produce from local farms and
+            make almost everything in-house—sauces, pickles, and breads.
+          </p>
+          <ul class="ticks">
+            <li>Fresh, seasonal ingredients</li>
+            <li>Vegetarian & vegan options</li>
+            <li>Takeaway & delivery available</li>
+          </ul>
+        </div>
+        <div class="about-card">
+          <h3>Hours</h3>
+          <p>Mon–Fri: 11:00–22:00<br/>Sat–Sun: 09:00–23:00</p>
+          <h3>Location</h3>
+          <p>123 Market Street, Pune</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Get in Touch</h2>
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('Thanks! We will contact you soon.');">
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required />
+          </div>
+          <div class="form-row">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" placeholder="+91 98765 43210" required />
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="I’d like to book a table for 4 at 8PM..."></textarea>
+          </div>
+          <button class="btn" type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span>  All rights reserved.</p>
+      <p><a href="mailto:hello@restaurant.example">hello@restaurant.example</a></p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
